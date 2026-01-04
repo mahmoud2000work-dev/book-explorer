@@ -1,0 +1,19 @@
+@import "tailwindcss";
+body {
+  direction: rtl;
+  font-family: "Tajawal", sans-serif;
+}
+@keyframes shimmer {
+  0% {
+    background-position: -450px 0;
+  }
+  100% {
+    background-position: 450px 0;
+  }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #e0e0e0 25%, #f8f8f8 37%, #e0e0e0 63%);
+  background-size: 800px 104px;
+  animation: shimmer 1.5s infinite linear;
+}
